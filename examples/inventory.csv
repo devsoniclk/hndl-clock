@@ -1,0 +1,5 @@
+name,shelf_life,migration,crypto,owner,notes
+patient-records-archive,25,4,rsa,records,legal retention
+payment-tls-frontend,1,2,ecdh,payments,session keys
+firmware-signing,15,5,ecdsa,platform,devices in field
+internal-backups,7,3,aes-256,infra,symmetric only
