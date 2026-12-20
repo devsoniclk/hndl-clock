@@ -44,3 +44,9 @@ CSV or JSON with `name, shelf_life, migration, crypto` (+ optional `owner, notes
 The tool deliberately ships **no** default timeline: pick one from a source you trust and record it with the result.
 
 Pairs with [pqc-scan](https://github.com/devsoniclk/pqc-scan) (find the crypto) and [shor-cost](https://github.com/devsoniclk/shor-cost) (reason about z). Zero dependencies, Python 3.9+. MIT.
+
+## Tests
+
+```bash
+python3 -m unittest discover -s tests
+```
