@@ -16,3 +16,6 @@ hndl-clock = "hndl_clock.cli:main"
 
 [tool.setuptools]
 packages = ["hndl_clock"]
+
+[tool.setuptools.package-data]
+hndl_clock = ["py.typed"]
